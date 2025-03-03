@@ -1,5 +1,3 @@
-# Quickstart
-
 [//]: # (Links)
 [//]: # (Any item starting with `i_` is an image, otherwise, it's a normal redirection.)
 [github_repo_source]: https://github.com/Sombody101/APKognito
