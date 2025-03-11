@@ -1,0 +1,1 @@
+APKognito | Sombody101 | [GLP-3.0 License](https://github.com/Sombody101/APKognito/blob/master/LICENSE.txt)
